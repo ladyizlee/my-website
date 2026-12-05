@@ -38,7 +38,7 @@
         <nav>
             <ul>
                 <li><a class="box-button box-button--small" href="index.html">BOX KLUBBERS<span class="box-button__sub">welcome home</span></a></li>
-                <li><a class="box-button box-button--small" href="bingo.html">BINGO CARDS<span class="box-button__sub">[LIVESTREAMS]</span></a></li>
+                <li><a class="box-button box-button--small" href="bingo.html">LIVESTREAMS<span class="box-button__sub">[BINGO & WHEEL]</span></a></li>
                 <li><a class="box-button box-button--small" href="content.html">ALL LBT <br>CONTENT<span class="box-button__sub"></span></a></li>
                 <li><a class="box-button box-button--small" href="ep-index.html">OUR ONGOING<br>BTS DEEP DIVE<span class="box-button__sub"></span></a></li>
                 <li><a class="box-button box-button--small" href="about.html">L&K - ABOUT<span class="box-button__sub">OUR JOURNEY</span></a></li>
@@ -49,8 +49,9 @@
     </header>
 
 <nav class="jump-links" aria-label="Jump to the wheel">
-  <a class="box-button box-button--pink" href="#livestream-bingo">Livestream Bingo</a>
-  <a class="box-button box-button--aqua" href="#dj-wheel">Wheel</a>
+    <h3>Jump-to buttons:</h3>
+  <a class="box-button" id="box-button--pink" href="#livestream-bingo">Livestream Bingo</a>
+  <a class="box-button" id="box-button--aqua" href="#dj-wheel">DJ SPIN THAT WHEEL</a>
 </nav>
 
 <section class="hall-of-fame" id="hall-of-fame">
@@ -123,9 +124,8 @@
 </section>
 
 
-</div>
 
-    <script src="bingo.js"></script>
+<script src="bingo.js"></script>
 
 
 <div class="ad-slot">
@@ -143,26 +143,36 @@
      </script>
 </div>
 
-<div id="wrapper">
-    <section id="dj-wheel">
-        <h1>DJ Spin That Wheel</h1>
+<section id="dj-wheel">
+    <h1>🎡DJ Spin That Wheel🎡</h1>
         <h3>Since we won't typically have as much Bingo content during our regular Kozy Sunday Streams, 
-            we end each of those streams with a fun <strong>DJ Spin That Wheel segment!</strong> The document below (made by beloved ARMY, friend, and Box KLubber mod, <strong>Masha!!!</strong>)
+            we end each of those streams with a fun <strong>DJ Spin That Wheel segment!</strong> The document below (made by beloved ARMY, friend, and Box KLub mod, <strong>Masha!!!</strong>)
             contains the wheel and instructions for the segment. It also outlines previous wheel picks, to avoid repetition.<br><br>Please keep in mind that, like most things with us, 
             we are learning and evolving as we grow; 
             we may occasionally make adjustments or updates to the wheel and instructions.</h3>
-    </section>
+</section>
     
+<a class="wheel-doc-link" href="https://docs.google.com/document/d/e/2PACX-1vQ5Fse8P4GlglEQE3M8885Cwim9RLM90n5hvQeK56UOKhsi-bBp3Xy5gb2zhMJvdrlao8NTowYLwRiz/pub" target="_blank" rel="noopener">
+  📄 Click to open the doc below in a new tab
+</a>
 
 <div class="wheel-doc-wrap">
   <iframe src="https://docs.google.com/document/d/e/2PACX-1vQ5Fse8P4GlglEQE3M8885Cwim9RLM90n5hvQeK56UOKhsi-bBp3Xy5gb2zhMJvdrlao8NTowYLwRiz/pub?embedded=true" title="DJ Spin That Wheel doc" loading="lazy">Loading…</iframe>
 </div>
-<a class="wheel-doc-link" href="https://docs.google.com/document/d/e/2PACX-1vQ5Fse8P4GlglEQE3M8885Cwim9RLM90n5hvQeK56UOKhsi-bBp3Xy5gb2zhMJvdrlao8NTowYLwRiz/pub?embedded=true" target="_blank" rel="noopener">
-  📄 Open in a new tab
-</a>
+
 <a href="#top" id="backToTop" class="back-to-top" aria-label="Back to top">⬆️</a>
 </div>
-
+<script>
+  (function () {
+    var btn = document.getElementById('backToTop');
+    if (!btn) return;
+    function toggle() {
+      btn.classList.toggle('show', window.scrollY > 400);
+    }
+    window.addEventListener('scroll', toggle, { passive: true });
+    toggle();
+  })();
+</script>
     <footer>
         Copyright &copy; 2026, <a href="mailto:letsboxthattogether@gmail.com">ladyizlee</a> |
         <a href="privacy.html">Privacy Policy</a>
