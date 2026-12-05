@@ -169,3 +169,15 @@ function renderCard() {
    ----------------------------------------------------- */
 document.getElementById("newCardBtn").addEventListener("click", renderCard);
 renderCard();
+
+
+
+  (function () {
+    var btn = document.getElementById('backToTop');
+    if (!btn) return;
+    function toggle() {
+      btn.classList.toggle('show', window.scrollY > 400);
+    }
+    window.addEventListener('scroll', toggle, { passive: true });
+    toggle();
+  })();

@@ -34,7 +34,7 @@
 <body>
     <div id="wrapper">
     <header>
-        <h1>Let's Box That: LIVE!</h1>       
+        <h1 id="top">Livestream Resources</h1>
         <nav>
             <ul>
                 <li><a class="box-button box-button--small" href="index.html">BOX KLUBBERS<span class="box-button__sub">welcome home</span></a></li>
@@ -48,9 +48,12 @@
         </nav>
     </header>
 
+<nav class="jump-links" aria-label="Jump to the wheel">
+  <a class="box-button box-button--pink" href="#livestream-bingo">Livestream Bingo</a>
+  <a class="box-button box-button--aqua" href="#dj-wheel">Wheel</a>
+</nav>
 
-
-<section class="hall-of-fame">
+<section class="hall-of-fame" id="hall-of-fame">
     <h2>🏆 Bingo Hall of Fame 🏆</h2>
 
     <div class="winner-spotlight">
@@ -92,9 +95,7 @@
 </section>
 
 
-
-
-    <h1>Livestream Bingo</h1>
+<h1 id="livestream-bingo">Livestream Bingo</h1>
     <p>
         <ol>
             <li>Click the button below to randomly generate a <strong>new</strong> card.</li>
@@ -110,9 +111,9 @@
         <button id="newCardBtn">🎲 New Bingo Card</button>
     </div>
 
-    <div id="bingoCard"></div>
+<div id="bingoCard"></div>
 
-<section class="form-box">
+<section class="form-box" id="bingo-form">
   <h2>Have a Bingo Square Idea?</h2>
   <p>Fill this Google Form out and see if it shows up on your card during the next livestream!</p>
   <div class="form-wrap">
@@ -121,11 +122,8 @@
 </div>
 </section>
 
-    <footer>
-        Copyright &copy; 2026, <a href="mailto:letsboxthattogether@gmail.com">ladyizlee</a> |
-        <a href="privacy.html">Privacy Policy</a>
-    </footer>
-    </div>
+
+</div>
 
     <script src="bingo.js"></script>
 
@@ -145,6 +143,30 @@
      </script>
 </div>
 
+<div id="wrapper">
+    <section id="dj-wheel">
+        <h1>DJ Spin That Wheel</h1>
+        <h3>Since we won't typically have as much Bingo content during our regular Kozy Sunday Streams, 
+            we end each of those streams with a fun <strong>DJ Spin That Wheel segment!</strong> The document below (made by beloved ARMY, friend, and Box KLubber mod, <strong>Masha!!!</strong>)
+            contains the wheel and instructions for the segment. It also outlines previous wheel picks, to avoid repetition.<br><br>Please keep in mind that, like most things with us, 
+            we are learning and evolving as we grow; 
+            we may occasionally make adjustments or updates to the wheel and instructions.</h3>
+    </section>
+    
+
+<div class="wheel-doc-wrap">
+  <iframe src="https://docs.google.com/document/d/e/2PACX-1vQ5Fse8P4GlglEQE3M8885Cwim9RLM90n5hvQeK56UOKhsi-bBp3Xy5gb2zhMJvdrlao8NTowYLwRiz/pub?embedded=true" title="DJ Spin That Wheel doc" loading="lazy">Loading…</iframe>
+</div>
+<a class="wheel-doc-link" href="https://docs.google.com/document/d/e/2PACX-1vQ5Fse8P4GlglEQE3M8885Cwim9RLM90n5hvQeK56UOKhsi-bBp3Xy5gb2zhMJvdrlao8NTowYLwRiz/pub?embedded=true" target="_blank" rel="noopener">
+  📄 Open in a new tab
+</a>
+<a href="#top" id="backToTop" class="back-to-top" aria-label="Back to top">⬆️</a>
+</div>
+
+    <footer>
+        Copyright &copy; 2026, <a href="mailto:letsboxthattogether@gmail.com">ladyizlee</a> |
+        <a href="privacy.html">Privacy Policy</a>
+    </footer>
 </body>
 
 </html>
