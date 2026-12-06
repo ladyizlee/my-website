@@ -516,6 +516,7 @@ nav ul li:hover ul li a:hover {
 }
 
 .displaying-screenshots img {
+    margin: 0 auto;
     width: 100%;
     max-width: 400px;
     height: 100%;
